@@ -1,0 +1,37 @@
+:root {
+  color-scheme: light;
+  --bg: #f3f6fb;
+  --ink: #102033;
+  --muted: #52627a;
+  --blue: #1d4e89;
+  --card: #ffffff;
+  --line: #d5deea;
+  --good: #0f6b45;
+  --bad: #8d2c2c;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #0e2744; color: var(--ink); font-family: system-ui, sans-serif; }
+button, input, textarea { font: inherit; }
+.app { max-width: 40rem; min-height: 100dvh; margin: 0 auto; background: var(--bg); display: flex; flex-direction: column; }
+header, nav { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+header { padding: 16px; background: #0e2744; color: white; }
+.brand { margin: 0; letter-spacing: 0.16em; font-weight: 700; }
+.tag, .score { margin: 0; color: #d5e4f7; }
+main { flex: 1; padding: 16px 16px 96px; }
+nav { position: sticky; bottom: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; padding: 8px; background: white; border-top: 1px solid var(--line); }
+nav button { min-height: 48px; border: 0; border-radius: 12px; background: transparent; color: var(--muted); }
+nav button[aria-current="page"] { background: var(--blue); color: white; }
+h1 { font-size: 1.8rem; line-height: 1.15; margin: 0 0 8px; }
+h2 { font-size: 1.05rem; margin: 0 0 8px; }
+.card, .panel { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; margin-bottom: 12px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.topic { text-align: left; min-height: 88px; border-radius: 16px; border: 1px solid var(--line); background: white; padding: 12px; }
+.primary, .choice { min-height: 48px; border-radius: 12px; border: 0; }
+.primary { width: 100%; background: var(--blue); color: white; }
+.choice { width: 100%; text-align: left; background: white; border: 1px solid var(--line); margin-bottom: 8px; padding: 10px 12px; }
+.choice.good { background: #e5f6ee; border-color: var(--good); }
+.choice.bad { background: #fdecec; border-color: var(--bad); }
+textarea { width: 100%; min-height: 96px; border-radius: 12px; border: 1px solid var(--line); padding: 12px; }
+.muted { color: var(--muted); }
+.pill { display: inline-block; border-radius: 999px; padding: 4px 8px; background: #e7eef8; color: var(--blue); font-size: 0.85rem; }
